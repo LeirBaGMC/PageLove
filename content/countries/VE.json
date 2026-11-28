@@ -1,15 +1,21 @@
 {
-  "iso": "VE",
   "name": "Venezuela",
-  "summary": "La disponibilidad de servicios y datos puede variar ampliamente por territorio.",
+  "iso": "VE",
   "region": "latam",
+  "summary": "La disponibilidad de servicios y datos puede variar ampliamente por territorio.",
   "values": {
     "depression": 4.8,
-    "anxiety": 6,
-    "eating": 0.35,
-    "bipolar": 0.7,
-    "schizophrenia": 0.31
+    "anxiety": 6.28,
+    "eating": 0.28,
+    "bipolar": 0.73,
+    "schizophrenia": 0.33
   },
-  "policy": {},
-  "observations": []
+  "policy": {
+    "actions": "Se desarrollan acciones de promoción de la salud mental, prevención, detección y atención de trastornos mentales, neurológicos y relacionados con el consumo de sustancias. También se trabaja en fortalecer la atención comunitaria mediante el programa mhGAP, que permite capacitar al personal de atención primaria para atender problemas de salud mental.",
+    "how": "Se busca integrar la salud mental en el primer nivel de atención, para que los centros de salud puedan atender casos frecuentes y derivar los de mayor complejidad a servicios especializados. En junio de 2024 se capacitó a 61 trabajadores de 35 centros de salud de Distrito Capital, La Guaira y Miranda mediante mhGAP.",
+    "coverage": "La atención de salud mental está contemplada en los esquemas de protección financiera pública para condiciones como depresión, ansiedad, psicosis y trastorno bipolar. Sin embargo, esto no garantiza que los servicios estén disponibles de manera efectiva en todo el territorio. La falta de personal especializado y las dificultades de funcionamiento de los servicios sanitarios afectan el acceso. Este es un punto importante en el caso venezolano. \nLa Comisión Interamericana de Derechos Humanos señaló en su informe de 2024 que el Estado no publica el boletín epidemiológico semanal desde 2016. Además, el Atlas de Salud Mental 2024 de la OMS indica que Venezuela no cuenta con un sistema nacional digital de registros de salud mental, no realizó una encuesta nacional de salud mental en los diez años anteriores y no publicó un informe nacional de salud mental en los dos años previos. Por eso, las cifras disponibles son parciales y no permiten conocer con precisión la situación de toda la población.",
+    "indicators": "Se consideran las capacitaciones al personal sanitario, la incorporación de servicios comunitarios y ambulatorios, y las personas beneficiadas. Como dato del bienio 2024–2025, la OMS reportó aproximadamente 360.000 personas beneficiadas por el fortalecimiento de servicios comunitarios y ambulatorios, además de 987 trabajadores de atención primaria capacitados y otros 100 profesionales formados mediante mhGAP. Estas cifras corresponden a resultados de un programa, no al total de atenciones de salud mental del país.",
+    "plan": "Venezuela no cuenta con una política o plan nacional independiente de salud mental ni con una ley específica de alcance nacional. Sí registra una estrategia específica de prevención del suicidio. El programa mhGAP funciona como una iniciativa de fortalecimiento de la atención, pero no sustituye una política nacional.",
+    "updated": "Ministerio del Poder Popular para la Salud y OPS/OMS – 2023 OPS – 2024 OMS – 2024 Comisión Interamericana de Derechos Humanos – 2024 PROVEA (Programa Venezolano de Educación Acción en Derechos Humanos)– 2025"
+  }
 }
