@@ -1,8 +1,8 @@
 {
-  "iso": "PK",
   "name": "Pakistán",
-  "summary": "La formación de personal y la integración en primer nivel son retos centrales.",
+  "iso": "PK",
   "region": "asia",
+  "summary": "La formación de personal y la integración en primer nivel son retos centrales.",
   "values": {
     "depression": 3.5,
     "anxiety": 4.2,
@@ -10,6 +10,12 @@
     "bipolar": 0.46,
     "schizophrenia": 0.26
   },
-  "policy": {},
-  "observations": []
+  "policy": {
+    "actions": "Se desarrollan acciones de prevención, detección y tratamiento de trastornos mentales, además de programas de apoyo psicosocial y atención a personas con problemas relacionados con el consumo de sustancias. También se promueve la integración de la salud mental en los servicios de atención primaria.",
+    "how": "La atención se brinda mediante hospitales psiquiátricos, unidades de salud mental en hospitales generales, centros de atención primaria y servicios comunitarios. Tras la descentralización del sistema sanitario, las provincias tienen la responsabilidad principal de organizar y prestar estos servicios. Sin embargo, la atención especializada continúa concentrándose principalmente en las ciudades.",
+    "coverage": "Existen servicios públicos y privados, pero el acceso es limitado por la escasez de profesionales: en 2026 se estimaban apenas 0,19 psiquiatras por cada 100.000 habitantes. Además, la concentración de especialistas en zonas urbanas y los gastos de atención dificultan el acceso para gran parte de la población.",
+    "indicators": "En 2023 se estimó que 32,4 millones de personas necesitaban atención por problemas de salud mental. Según cifras presentadas por el Gobierno en octubre de 2026, solo alrededor del 5 % de la población accede a estos servicios, lo que refleja una brecha de atención cercana al 95 %.",
+    "plan": "En octubre de 2026 se lanzó la Política Nacional de Salud Mental 2026–2035, que busca ampliar la atención comunitaria, integrar los servicios en la atención primaria y las escuelas, fortalecer el personal sanitario y mejorar la coordinación entre el Gobierno federal y las provincias. Sin embargo, su aplicación requiere todavía la elaboración de un plan de implementación y seguimiento junto con las autoridades provinciales.",
+    "updated": "Gobierno de Pakistán – 2026 Ministerio de Servicios Nacionales de Salud de Pakistán – 2026 Commonwealth Fund – 2026 "
+  }
 }
