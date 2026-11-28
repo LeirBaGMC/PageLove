@@ -4,11 +4,11 @@
   "region": "asia",
   "summary": "La formación de personal y la integración en primer nivel son retos centrales.",
   "values": {
-    "depression": 3.5,
-    "anxiety": 4.2,
-    "eating": 0.23,
-    "bipolar": 0.46,
-    "schizophrenia": 0.26
+    "depression": 4.76,
+    "anxiety": 4.8,
+    "eating": 0.19,
+    "bipolar": 0.36,
+    "schizophrenia": 0.35
   },
   "policy": {
     "actions": "Se desarrollan acciones de prevención, detección y tratamiento de trastornos mentales, además de programas de apoyo psicosocial y atención a personas con problemas relacionados con el consumo de sustancias. También se promueve la integración de la salud mental en los servicios de atención primaria.",
