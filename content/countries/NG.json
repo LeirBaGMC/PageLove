@@ -4,11 +4,11 @@
   "region": "africa",
   "summary": "La política depende de ampliar personal, medicamentos esenciales y primer nivel.",
   "values": {
-    "depression": 3.9,
-    "anxiety": 5,
-    "eating": 0.22,
-    "bipolar": 0.45,
-    "schizophrenia": 0.26
+    "depression": 4.34,
+    "anxiety": 6.98,
+    "eating": 0.16,
+    "bipolar": 0.46,
+    "schizophrenia": 0.31
   },
   "policy": {
     "actions": "Se realizan acciones de promoción, prevención, detección y tratamiento de trastornos mentales. Se busca ampliar la atención de problemas como depresión y ansiedad, prevenir el suicidio y ofrecer apoyo psicológico en comunidades y situaciones de emergencia.",
