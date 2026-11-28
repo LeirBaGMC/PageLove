@@ -1,8 +1,8 @@
 {
-  "iso": "VN",
   "name": "Vietnam",
-  "summary": "La red distrital y el primer nivel sostienen la expansión de servicios.",
+  "iso": "VN",
   "region": "asia",
+  "summary": "La red distrital y el primer nivel sostienen la expansión de servicios.",
   "values": {
     "depression": 3.7,
     "anxiety": 4.4,
@@ -10,6 +10,12 @@
     "bipolar": 0.49,
     "schizophrenia": 0.27
   },
-  "policy": {},
-  "observations": []
+  "policy": {
+    "actions": "Se realizan acciones de prevención, detección y tratamiento de trastornos mentales, con programas dirigidos especialmente a personas con esquizofrenia y epilepsia. También se promueve la integración de la salud mental en la atención primaria y en los servicios escolares. ",
+    "how": "La atención combina hospitales psiquiátricos, centros de salud y servicios comunitarios. En 2022, el 61 % de los hospitales y centros de salud distritales ofrecía atención ambulatoria en salud mental, pero solo el 9 % brindaba hospitalización, lo que evidencia una cobertura limitada en los niveles locales.",
+    "coverage": "La atención de la psicosis y el trastorno bipolar, así como de la depresión y la ansiedad, está incluida en los mecanismos públicos de protección financiera. No obstante, el acceso a consultas ambulatorias sigue siendo costoso para buena parte de la población y existen diferencias entre los servicios disponibles en hospitales y centros distritales.",
+    "indicators": "Se utilizan estimaciones de prevalencia y registros de atención. Para 2021, se estimó que el 10,1 % de la población tenía algún trastorno mental. Sin embargo, Vietnam no contaba con una encuesta nacional reciente de salud mental según el Atlas de la OMS de 2024, por lo que estas cifras no provienen de una medición nacional.",
+    "plan": "Vietnam contó con una Estrategia Nacional de Salud Mental para el período 2016–2025, orientada a la prevención y al fortalecimiento de la atención comunitaria. Ese período ya concluyó y el Atlas de Salud Mental de la OMS de 2024 no registra una política o un plan nacional independiente que la sustituya. Tampoco identifica una ley específica de salud mental.",
+    "updated": "Organización Mundial de la Salud – 2024 Commonwealth Fund – 2026 "
+  }
 }
