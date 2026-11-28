@@ -1,8 +1,8 @@
 {
-  "iso": "GB",
   "name": "Reino Unido",
-  "summary": "El NHS permite observar cómo el acceso temprano se mide junto a una demanda creciente.",
+  "iso": "GB",
   "region": "europe",
+  "summary": "El NHS permite observar cómo el acceso temprano se mide junto a una demanda creciente.",
   "values": {
     "depression": 4.6,
     "anxiety": 6.6,
@@ -10,6 +10,12 @@
     "bipolar": 0.85,
     "schizophrenia": 0.32
   },
-  "policy": {},
-  "observations": []
+  "policy": {
+    "actions": "Programas de promoción, prevención, diagnóstico y tratamiento de trastornos mentales, con énfasis en la prevención del suicidio, la atención de la depresión y la ansiedad, las enfermedades mentales graves y el bienestar emocional. Destacan los servicios de salud mental del NHS (National Health Service), las terapias psicológicas, la atención de crisis y las estrategias de prevención del suicidio. En Inglaterra se aplica la Estrategia de Prevención del Suicidio 2023–2028, que prioriza la intervención temprana y el apoyo a grupos vulnerables.",
+    "how": "La atención se organiza mediante los sistemas públicos de salud de Inglaterra, Escocia, Gales e Irlanda del Norte. Integra médicos de atención primaria (GP), equipos comunitarios de salud mental, servicios de terapia psicológica, hospitales y equipos especializados de crisis. Se promueve la atención multidisciplinaria, la derivación a especialistas y la coordinación con los servicios sociales. En Inglaterra, el NHS desarrolla mecanismos de seguimiento de pacientes, atención personalizada y prevención del suicidio.",
+    "coverage": "Cuenta con sistemas públicos de salud de cobertura universal para la población que cumple los requisitos de residencia y elegibilidad, financiados principalmente mediante impuestos. La atención no depende de estar empleado ni de contratar un seguro privado. El NHS en Inglaterra, Escocia y Gales, y Health and Social Care (HSC) en Irlanda del Norte, proporcionan servicios públicos de salud mental generalmente gratuitos en el momento de recibir la atención para las personas con derecho a ellos. También existen seguros privados voluntarios. Sin embargo, pueden presentarse barreras relacionadas con listas de espera, disponibilidad de especialistas y diferencias territoriales. Las personas extranjeras visitantes o no residentes pueden estar sujetas a condiciones específicas de acceso y cobro.",
+    "indicators": "Se monitorean indicadores como las tasas de suicidio, el número de defunciones por esta causa, el acceso a tratamientos psicológicos, los tiempos de espera, la utilización de servicios y la atención a personas con problemas graves de salud mental. La Oficina Nacional de Estadísticas (ONS) publica datos de suicidio correspondientes a Inglaterra y Gales, mientras que NHS England registra indicadores de acceso y funcionamiento de los servicios.",
+    "plan": "La Estrategia de Prevención del Suicidio para Inglaterra 2023–2028 establece acciones de prevención, apoyo a grupos vulnerables y coordinación entre instituciones. Su plan de acción desarrolla medidas para reducir el riesgo de suicidio. La Ley de Salud Mental de 1983 (Mental Health Act), aplicable a Inglaterra y Gales con sus modificaciones posteriores, forma parte del marco jurídico que regula determinadas intervenciones y garantías en salud mental. Escocia e Irlanda del Norte cuentan con marcos normativos propios.",
+    "updated": "Gobierno del Reino Unido (GOV.UK) -2025, Servicio Nacional de Salud de Inglaterra (NHS England) -2020/2025/2026, Oficina Nacional de Estadísticas (ONS), estadísticas proporcionadas corresponden principalmente a Inglaterra y Gales, por lo que no deben presentarse automáticamente como cifras del Reino Unido completo. - 2026"
+  }
 }
