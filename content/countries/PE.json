@@ -1,8 +1,8 @@
 {
-  "iso": "PE",
   "name": "Perú",
-  "summary": "La lectura combina centros de salud mental comunitarios, primer nivel y brechas de acceso territorial.",
+  "iso": "PE",
   "region": "latam",
+  "summary": "La lectura combina centros de salud mental comunitarios, primer nivel y brechas de acceso territorial.",
   "values": {
     "depression": 4.6,
     "anxiety": 5.8,
@@ -10,6 +10,12 @@
     "bipolar": 0.68,
     "schizophrenia": 0.3
   },
-  "policy": {},
-  "observations": []
+  "policy": {
+    "actions": "Se desarrollan programas de promoción, prevención, detección y tratamiento de trastornos mentales, priorizando la depresión, la ansiedad, la prevención del suicidio y la atención de problemas psicosociales. Destacan los Centros de Salud Mental Comunitaria (CSMC), las intervenciones en instituciones educativas y la orientación gratuita mediante la Línea 113, opción 5, del Ministerio de Salud (MINSA).",
+    "how": "La atención se organiza mediante un modelo comunitario que integra establecimientos de atención primaria, Centros de Salud Mental Comunitaria (CSMC), hospitales y servicios especializados. Se prioriza la detección temprana, el tratamiento ambulatorio, el acompañamiento familiar y la rehabilitación psicosocial. En 2026, el MINSA también reporta mesas de trabajo multisectoriales destinadas a fortalecer las políticas públicas de salud mental y la coordinación entre instituciones.",
+    "coverage": "Posee un sistema de salud segmentado según el régimen de aseguramiento. El Seguro Integral de Salud (SIS) brinda cobertura pública a personas residentes sin otro seguro de salud, incluyendo población de bajos ingresos y otras personas elegibles. EsSalud (Seguro Social de Salud) atiende principalmente a trabajadores asegurados, pensionistas y sus derechohabientes. También existen regímenes para las Fuerzas Armadas y la Policía Nacional, además de seguros privados y EPS (Entidades Prestadoras de Salud).\nLa atención de salud mental se ofrece mediante establecimientos públicos y Centros de Salud Mental Comunitaria, según la red de atención y el aseguramiento correspondiente. Aunque se busca ampliar la cobertura, persisten barreras geográficas, desigualdades territoriales y dificultades para acceder a especialistas.",
+    "indicators": "Se registran indicadores como defunciones por suicidio, intentos de suicidio, lesiones autoinfligidas y casos atendidos por trastornos mentales (primer episodico psicotico) y problemas psicosociales (violencia familiar). Según las cifras del MINSA (Ministerio de Salud del Perú) en 2024 se registraron 749 suicidios y 6.910 casos de envenenamiento o lesiones autoinfligidas; hasta el 8 de septiembre de 2025 se reportaron 541 suicidios. Asimismo, el informe del Congreso señala 1.863.674 casos atendidos durante 2024 y 828.955 hasta junio de 2025.",
+    "plan": "La Ley N.º 30947, Ley de Salud Mental, promulgada en 2019, establece la protección del derecho a la salud mental y promueve una atención integral, comunitaria y respetuosa de los derechos humanos. \nTiene el Plan de salud mental en instituciones educativas “Salud mental en tu cole” 2025–2026. Plan Nacional para la prevención y tratamiento de Alzheimer y otras demencias, 2026–2028. Mesa Multisectorial para fortalecer las políticas públicas de salud mental (2026).\n",
+    "updated": "MINSA 2026, MINSA — Datos de suicidio y autolesiones de 2024–2025, INSM “HN-HN”- 2025"
+  }
 }
