@@ -4,11 +4,11 @@
   "region": "asia",
   "summary": "La escala territorial y la continuidad de atención comunitaria son claves para leer la respuesta.",
   "values": {
-    "depression": 4.1,
-    "anxiety": 5,
-    "eating": 0.28,
-    "bipolar": 0.58,
-    "schizophrenia": 0.29
+    "depression": 3.9,
+    "anxiety": 4.1,
+    "eating": 0.25,
+    "bipolar": 0.49,
+    "schizophrenia": 0.2
   },
   "policy": {
     "actions": "Se ofrece prevención, diagnóstico, tratamiento y rehabilitación médica de los trastornos mentales. La legislación también contempla la atención psiquiátrica de urgencia y la protección de los derechos de los pacientes.",
