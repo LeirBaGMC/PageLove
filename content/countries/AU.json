@@ -4,10 +4,10 @@
   "region": "oceania",
   "summary": "La tele salud mental y la adaptación cultural ayudan a cubrir territorios remotos.",
   "values": {
-    "depression": 5,
-    "anxiety": 6.7,
-    "eating": 0.52,
-    "bipolar": 0.9,
+    "depression": 3.98,
+    "anxiety": 11.46,
+    "eating": 1.03,
+    "bipolar": 0.69,
     "schizophrenia": 0.33
   },
   "policy": {
