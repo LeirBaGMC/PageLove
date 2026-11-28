@@ -4,11 +4,11 @@
   "region": "latam",
   "summary": "La lectura combina centros de salud mental comunitarios, primer nivel y brechas de acceso territorial.",
   "values": {
-    "depression": 4.6,
-    "anxiety": 5.8,
-    "eating": 0.34,
-    "bipolar": 0.68,
-    "schizophrenia": 0.3
+    "depression": 3.49,
+    "anxiety": 10.14,
+    "eating": 0.47,
+    "bipolar": 0.72,
+    "schizophrenia": 0.25
   },
   "policy": {
     "actions": "Se desarrollan programas de promoción, prevención, detección y tratamiento de trastornos mentales, priorizando la depresión, la ansiedad, la prevención del suicidio y la atención de problemas psicosociales. Destacan los Centros de Salud Mental Comunitaria (CSMC), las intervenciones en instituciones educativas y la orientación gratuita mediante la Línea 113, opción 5, del Ministerio de Salud (MINSA).",
