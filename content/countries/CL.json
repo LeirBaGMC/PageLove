@@ -4,11 +4,11 @@
   "region": "latam",
   "summary": "La expansión de servicios en atención primaria convive con brechas de especialistas y continuidad.",
   "values": {
-    "depression": 5.2,
-    "anxiety": 6.8,
-    "eating": 0.42,
-    "bipolar": 0.75,
-    "schizophrenia": 0.34
+    "depression": 4.8,
+    "anxiety": 9.81,
+    "eating": 0.39,
+    "bipolar": 0.78,
+    "schizophrenia": 0.26
   },
   "policy": {
     "actions": "Se desarrolla programas de promoción, prevención, diagnóstico y tratamiento de trastornos mentales, con énfasis en la prevención del suicidio, la atención de la depresión, las adicciones y el fortalecimiento de la salud mental comunitaria. Dispone de la línea gratuita *4141 para la prevención del suicidio y promueve estrategias de acompañamiento psicológico, intervención temprana y reducción del estigma.",
