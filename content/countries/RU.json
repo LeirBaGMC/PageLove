@@ -1,8 +1,8 @@
 {
-  "iso": "RU",
   "name": "Rusia",
-  "summary": "La escala territorial y la continuidad de atención comunitaria son claves para leer la respuesta.",
+  "iso": "RU",
   "region": "asia",
+  "summary": "La escala territorial y la continuidad de atención comunitaria son claves para leer la respuesta.",
   "values": {
     "depression": 4.1,
     "anxiety": 5,
@@ -10,6 +10,12 @@
     "bipolar": 0.58,
     "schizophrenia": 0.29
   },
-  "policy": {},
-  "observations": []
+  "policy": {
+    "actions": "Se ofrece prevención, diagnóstico, tratamiento y rehabilitación médica de los trastornos mentales. La legislación también contempla la atención psiquiátrica de urgencia y la protección de los derechos de los pacientes.",
+    "how": "La atención se presta en servicios ambulatorios y hospitalarios. Puede incluir consultas psiquiátricas, tratamiento, rehabilitación y seguimiento médico. Los casos que requieren internación son atendidos en establecimientos especializados; también existen servicios de atención ambulatoria.",
+    "coverage": "La atención psiquiátrica está garantizada por el Estado y se presta en instituciones públicas y privadas autorizadas. El sistema público se financia mediante el seguro médico obligatorio y las garantías estatales de atención gratuita. También existen servicios privados, cuyo acceso depende del pago o del seguro contratado.",
+    "indicators": "Se registran los nuevos diagnósticos de trastornos mentales y del comportamiento, las personas que reciben seguimiento y quienes solicitan atención psiquiátrica. Según Rosstat, en 2023 se registraron aproximadamente 460.400 nuevos diagnósticos de trastornos mentales en la población. Esta cifra representa diagnósticos registrados por primera vez, no la cantidad total de personas que viven con estos trastornos.",
+    "plan": "El marco legal específico es la Ley de Atención Psiquiátrica y Garantías de los Derechos de los Ciudadanos durante su Prestación, que continúa vigente y cuya última modificación identificada es de julio de 2024. Además, está vigente la Estrategia de Desarrollo de la Salud de la Federación Rusa hasta 2030, aprobada en diciembre de 2025. Esta última abarca el sistema sanitario general.",
+    "updated": "Gobierno de la Federación Rusa - 2025, Rosstat – 2025, Legislación de la Federación Rusa – 2024"
+  }
 }
