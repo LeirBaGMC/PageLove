@@ -4,11 +4,11 @@
   "region": "europe",
   "summary": "El NHS permite observar cómo el acceso temprano se mide junto a una demanda creciente.",
   "values": {
-    "depression": 4.6,
-    "anxiety": 6.6,
+    "depression": 6.8,
+    "anxiety": 11.27,
     "eating": 0.5,
-    "bipolar": 0.85,
-    "schizophrenia": 0.32
+    "bipolar": 0.64,
+    "schizophrenia": 0.28
   },
   "policy": {
     "actions": "Programas de promoción, prevención, diagnóstico y tratamiento de trastornos mentales, con énfasis en la prevención del suicidio, la atención de la depresión y la ansiedad, las enfermedades mentales graves y el bienestar emocional. Destacan los servicios de salud mental del NHS (National Health Service), las terapias psicológicas, la atención de crisis y las estrategias de prevención del suicidio. En Inglaterra se aplica la Estrategia de Prevención del Suicidio 2023–2028, que prioriza la intervención temprana y el apoyo a grupos vulnerables.",
