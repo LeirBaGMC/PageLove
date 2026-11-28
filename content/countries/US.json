@@ -1,8 +1,8 @@
 {
-  "iso": "US",
   "name": "Estados Unidos",
-  "summary": "Alta disponibilidad de medición y servicios, con diferencias de acceso y cobertura.",
+  "iso": "US",
   "region": "northamerica",
+  "summary": "Alta disponibilidad de medición y servicios, con diferencias de acceso y cobertura.",
   "values": {
     "depression": 6.3,
     "anxiety": 8.2,
@@ -11,10 +11,13 @@
     "schizophrenia": 0.34
   },
   "policy": {
-    "actions": "La guía federal para la atención en crisis describe acceso a contacto inmediato, respuesta móvil y espacios de atención.",
-    "plan": "National Behavioral Health Crisis Care Guidance (2025)",
+    "actions": "Desarrolla programas de promoción, prevención, detección y tratamiento de trastornos mentales y por consumo de sustancias. Destacan las iniciativas de la Administración de Servicios de Salud Mental y Abuso de Sustancias (SAMHSA), la prevención del suicidio, la atención de crisis y la rehabilitación comunitaria. La Línea 988 ofrece apoyo gratuito las 24 horas para personas en crisis emocional o suicida. También se financian programas de intervención temprana, tratamiento de trastornos mentales graves y apoyo a poblaciones vulnerables.",
+    "how": "La atención se organiza mediante un sistema descentralizado que combina instituciones federales, gobiernos estatales, aseguradoras públicas y privadas, hospitales, centros comunitarios y profesionales independientes. SAMHSA coordina programas de prevención y tratamiento, mientras que su Centro de Servicios de Salud Mental (CMHS) impulsa el desarrollo de servicios comunitarios. Medicaid financia prestaciones de salud mental para poblaciones elegibles y los Centros Comunitarios Certificados de Salud Conductual (CCBHC) buscan integrar la atención psicológica, psiquiátrica y de crisis. El sistema también utiliza equipos interdisciplinarios, servicios de telesalud, atención ambulatoria, hospitalización y derivaciones desde la Línea 988.",
+    "coverage": "Posee un sistema sanitario descentralizado, mixto y segmentado, sin aseguramiento público universal para toda la población. El acceso depende principalmente del tipo de seguro, los ingresos, la edad, la situación laboral y los requisitos de los programas públicos. Medicaid cubre a determinados grupos de bajos ingresos y otras poblaciones elegibles, mientras que Medicare atiende principalmente a personas de 65 años o más y a algunas personas con discapacidades. Muchos trabajadores reciben seguros privados mediante sus empleadores, y otras personas contratan planes individuales. También existen servicios para veteranos y programas comunitarios. Las personas sin seguro pueden enfrentar costos elevados y dificultades de acceso, aunque disponen de ciertos servicios públicos y comunitarios. La Línea 988 ofrece asistencia gratuita independientemente del aseguramiento.",
+    "indicators": "Se monitorean indicadores como la prevalencia de trastornos mentales, episodios depresivos, pensamientos e intentos de suicidio, trastornos por consumo de sustancias, utilización de tratamientos y necesidades de atención no cubiertas. La Encuesta Nacional sobre Uso de Drogas y Salud (NSDUH), realizada por SAMHSA, proporciona estimaciones poblacionales sobre estos problemas y el acceso a tratamiento. Los CDC (Centros para el Control y la Prevención de Enfermedades) registran las defunciones y tasas de mortalidad por suicidio, incluyendo diferencias por edad, sexo y territorio.",
+    "plan": "Las políticas federales de salud mental se desarrollan mediante programas de SAMHSA, el Centro de Servicios de Salud Mental y las iniciativas de prevención del suicidio. Entre los marcos nacionales se encuentra la Estrategia Nacional de Prevención del Suicidio de 2024 y su Plan Federal de Acción 2024–2026. La Ley de Paridad en Salud Mental y Equidad en Adicciones de 2008 establece obligaciones de paridad para determinados planes de seguro respecto de la cobertura de salud mental y consumo de sustancias.",
+    "updated": "Administración de Servicios de Salud Mental y Abuso de Sustancias (SAMHSA) - 2024/2025 Departamento de Salud y Servicios Humanos (HHS) 2026 Centros para el Control y la Prevención de Enfermedades (CDC) 2001-2024 Encuesta Nacional sobre Uso de Drogas y Salud (NSDUH) 2024 -2025",
     "source": "SAMHSA",
     "link": "https://www.samhsa.gov/mental-health/national-behavioral-health-crisis-care"
-  },
-  "observations": []
+  }
 }
