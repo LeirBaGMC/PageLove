@@ -4,11 +4,11 @@
   "region": "latam",
   "summary": "La RAPS permite observar la transición desde la institucionalización hacia redes territoriales.",
   "values": {
-    "depression": 5.1,
-    "anxiety": 6.2,
+    "depression": 3.89,
+    "anxiety": 11.58,
     "eating": 0.39,
-    "bipolar": 0.8,
-    "schizophrenia": 0.33
+    "bipolar": 0.83,
+    "schizophrenia": 0.31
   },
   "policy": {
     "actions": "Brasil desarrolla acciones de promoción, prevención y tratamiento de trastornos mentales y consumo problemático de sustancias. Destacan la atención comunitaria, cuidado en crisis, la prevención del suicidio, la rehabilitación psicosocial y la reinsercion social de las personas con trastornos mentales, principalmente a través del Sistema Único de Salud (SUS) y los Centros de Atención Psicosocial (CAPS). En 2026, el Ministerio de Salud también habilitó teleatención de salud mental a través de Meu SUS Digital.",
