@@ -1,8 +1,8 @@
 {
-  "iso": "PT",
   "name": "Portugal",
-  "summary": "La integración en el SNS permite seguir continuidad y acceso temprano.",
+  "iso": "PT",
   "region": "europe",
+  "summary": "La integración en el SNS permite seguir continuidad y acceso temprano.",
   "values": {
     "depression": 4.3,
     "anxiety": 5.9,
@@ -10,6 +10,12 @@
     "bipolar": 0.76,
     "schizophrenia": 0.3
   },
-  "policy": {},
-  "observations": []
+  "policy": {
+    "actions": "Desarrolla programas de promoción del bienestar psicológico, prevención de trastornos mentales, detección temprana, tratamiento y rehabilitación psicosocial mediante el Servicio Nacional de Salud (SNS). Destacan el Programa Nacional para la Salud Mental, la prevención del suicidio, la atención de la depresión, ansiedad y trastornos mentales graves, así como las intervenciones dirigidas a grupos vulnerables. También promueve la integración comunitaria, la reducción del estigma y el fortalecimiento de los servicios territoriales.",
+    "how": "La atención se organiza mediante el SNS (Serviço Nacional de Saúde-Sistema público de Salud), articulando centros de atención primaria, hospitales, servicios de psiquiatría y equipos comunitarios multidisciplinarios de salud mental. El modelo busca sustituir progresivamente la atención centrada en instituciones hospitalarias por servicios comunitarios, con seguimiento cercano al entorno familiar y social. Se promueve la coordinación entre psiquiatras, psicólogos, médicos generales, enfermeros, trabajadores sociales y otros profesionales. La reforma sanitaria también contempla la creación y fortalecimiento de equipos comunitarios, la continuidad de cuidados, la rehabilitación psicosocial y la integración con los servicios sociales. Las unidades locales de salud participan en la coordinación territorial de la atención.",
+    "coverage": "Portugal dispone de un sistema sanitario público de cobertura universal, el Servicio Nacional de Salud (SNS), financiado principalmente mediante impuestos. Los ciudadanos portugueses y las personas extranjeras residentes que cumplen los requisitos legales pueden acceder a servicios públicos de salud, incluidos los de salud mental, sin depender exclusivamente de su empleo, ingresos o afiliación laboral. La mayoría de las prestaciones públicas están exentas de tasas moderadoras, aunque existen excepciones y condiciones específicas. También operan seguros privados y subsistemas sanitarios especiales, como ADSE (Instituto de Proteção e Assistência na Doença, I. P., es el subsistema de salud público en Portugal dirigido a funcionarios, trabajadores de la Administración Pública, jubilados del sector público y sus familiares habilitados). Persisten dificultades de acceso relacionadas con listas de espera, desigualdades territoriales y disponibilidad de profesionales especializados. ",
+    "indicators": "Se monitorean indicadores como la mortalidad por suicidio, la morbilidad por trastornos mentales, las consultas de psiquiatría y psicología, las hospitalizaciones, las urgencias y la utilización de servicios. También se consideran los recursos humanos, la disponibilidad de dispositivos comunitarios y el funcionamiento de programas preventivos. El portal Transparencia SNS publica información sobre actividad sanitaria, mientras que el Instituto Nacional de Estadística (INE) proporciona estadísticas de salud y mortalidad. Según la publicación institucional de septiembre de 2026 proporcionada, la Línea Nacional de Prevención del Suicidio (1411) registró aproximadamente 25.600 llamadas durante su primer año.",
+    "plan": "La reforma de salud mental impulsada desde 2021 busca fortalecer los servicios comunitarios y reducir la dependencia de la institucionalización. La Ley N.º 35/2023 estableció un nuevo marco jurídico de salud mental, centrado en los derechos de las personas, la autonomía, la atención comunitaria y las garantías en las intervenciones involuntarias. Según la publicación del SNS del 22 de septiembre de 2026, el Gobierno invitó a la Organización Mundial de la Salud a evaluar el estado de la reforma.",
+    "updated": "SNS — 2023/2026, INE Portugal — Estadísticas de salud 2024"
+  }
 }
