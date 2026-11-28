@@ -4,11 +4,11 @@
   "region": "latam",
   "summary": "La política nacional pone el foco en derechos, comunidad y sustitución progresiva del modelo asilar.",
   "values": {
-    "depression": 4.7,
-    "anxiety": 5.9,
-    "eating": 0.35,
-    "bipolar": 0.7,
-    "schizophrenia": 0.31
+    "depression": 4.17,
+    "anxiety": 9.39,
+    "eating": 0.37,
+    "bipolar": 0.79,
+    "schizophrenia": 0.26
   },
   "policy": {
     "actions": "Se trabaja en la promoción de la salud mental, la prevención de los padecimientos, la atención de trastornos mentales y consumos problemáticos, la rehabilitación y la inclusión social. Se busca reemplazar progresivamente el modelo centrado en internaciones psiquiátricas prolongadas por una atención comunitaria, respetuosa de los derechos humanos.\n",
