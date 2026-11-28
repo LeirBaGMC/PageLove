@@ -4,11 +4,11 @@
   "region": "northamerica",
   "summary": "El sistema público convive con brechas de oportunidad y una agenda comunitaria.",
   "values": {
-    "depression": 5.5,
-    "anxiety": 7.1,
-    "eating": 0.55,
-    "bipolar": 0.9,
-    "schizophrenia": 0.34
+    "depression": 3.66,
+    "anxiety": 7.39,
+    "eating": 0.46,
+    "bipolar": 0.71,
+    "schizophrenia": 0.21
   },
   "policy": {
     "actions": "Los objetivos de la Comisión de Salud Mental de Canadá, una organización creada por el Gobierno de Canadá, independiente y sin fines de lucro, son crear estándares de calidad, impulsar la formación en Primeros Auxilios en Salud Mental, tomar iniciativas en la prevención comunitaria, promover la atención en plataformas digitales, disminuir la brecha para grupos vulnerables y recopilar datos para evaluación e investigación.",
