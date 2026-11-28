@@ -1,8 +1,8 @@
 {
-  "iso": "KZ",
   "name": "Kazajistán",
-  "summary": "La política combina atención primaria, servicios especializados y apoyo comunitario.",
+  "iso": "KZ",
   "region": "asia",
+  "summary": "La política combina atención primaria, servicios especializados y apoyo comunitario.",
   "values": {
     "depression": 3.8,
     "anxiety": 4.5,
@@ -10,6 +10,12 @@
     "bipolar": 0.5,
     "schizophrenia": 0.27
   },
-  "policy": {},
-  "observations": []
+  "policy": {
+    "actions": "Desarrolla acciones de promoción, prevención, diagnóstico, tratamiento y rehabilitación de trastornos mentales mediante sus servicios públicos de salud. Se abordan problemas como la depresión, la ansiedad, los trastornos mentales graves, las adicciones y la prevención del suicidio. También se desarrollan iniciativas de apoyo psicológico para niños, adolescentes y jóvenes, especialmente desde el ámbito educativo. Las referencias oficiales proporcionadas para 2026 mencionan reformas del sistema de salud mental, fortalecimiento de la atención psicológica juvenil y programas regionales de prevención de conductas suicidas.",
+    "how": "La atención se organiza mediante el Ministerio de Salud, las autoridades sanitarias regionales, los establecimientos de atención primaria, los centros de salud mental y los hospitales especializados. Se combinan consultas ambulatorias, tratamiento psiquiátrico, atención hospitalaria, seguimiento clínico y rehabilitación psicosocial. El país busca integrar progresivamente la identificación de problemas de salud mental en la atención primaria, facilitar las derivaciones a especialistas y fortalecer la coordinación con instituciones educativas y servicios sociales. Las iniciativas regionales incluyen apoyo psicológico escolar, detección de factores de riesgo y prevención del suicidio en adolescentes.",
+    "coverage": "Kazajistán cuenta con un sistema público financiado mediante el presupuesto estatal y el Seguro Social de Salud Obligatorio. La atención psiquiátrica de urgencia y programada está contemplada dentro del volumen garantizado de atención médica gratuita. Otros servicios especializados pueden estar cubiertos por el seguro obligatorio, según las prestaciones y condiciones de afiliación.",
+    "indicators": "Se registran nuevos diagnósticos de trastornos mentales, las enfermedades relacionadas con el consumo de sustancias y las personas bajo seguimiento médico. En 2025, la incidencia registrada de trastornos mentales fue de 58,5 casos por cada 100.000 mujeres y 94,3 por cada 100.000 hombres.",
+    "plan": "El marco legal se encuentra en el Código de Salud de Kazajistán y en el estándar nacional de organización de la atención médico-social en salud mental, actualizado en diciembre de 2024. Además, en julio de 2026 el Gobierno aprobó el Plan Integral de Protección de la Salud Mental 2027–2030, que prioriza la prevención, la detección temprana, la atención comunitaria, la digitalización y el fortalecimiento de los servicios. Su período de aplicación comienza en 2027.",
+    "updated": "Gobierno de Kazajistán, Ministerio de Salud, Oficina de Estadísticas Nacionales."
+  }
 }
