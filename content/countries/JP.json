@@ -1,8 +1,8 @@
 {
-  "iso": "JP",
   "name": "Japón",
-  "summary": "La prevención del suicidio, la salud laboral y la comunidad son ejes visibles.",
+  "iso": "JP",
   "region": "asia",
+  "summary": "La prevención del suicidio, la salud laboral y la comunidad son ejes visibles.",
   "values": {
     "depression": 3.7,
     "anxiety": 4.5,
@@ -10,6 +10,12 @@
     "bipolar": 0.6,
     "schizophrenia": 0.29
   },
-  "policy": {},
-  "observations": []
+  "policy": {
+    "actions": "Se desarrolla programas de promoción, prevención y atención de problemas de salud mental, con especial énfasis en la prevención del suicidio, la reducción del estigma, el bienestar psicológico y la salud mental laboral. Destacan las campañas nacionales de prevención del suicidio, las medidas contra el exceso de trabajo (karoshi) y el programa «Cocoro Supporters», que capacita a personas de la comunidad para reconocer problemas de salud mental y ofrecer apoyo inicial.",
+    "how": "La atención se organiza mediante servicios médicos especializados, hospitales, centros comunitarios y organismos locales de salud y bienestar. Se promueve un sistema de atención integral comunitaria que coordina servicios sanitarios, asistencia social, educación y apoyo laboral. Las estrategias de prevención del suicidio involucran a instituciones nacionales, gobiernos locales y organizaciones comunitarias. El programa «Cocoro Supporters» busca fortalecer las redes de apoyo y la identificación temprana de personas que necesitan ayuda.",
+    "coverage": "apón cuenta con un sistema de aseguramiento sanitario universal basado principalmente en la residencia, no exclusivamente en la ciudadanía. Los trabajadores afiliados y sus dependientes acceden a seguros de salud vinculados al empleo, mientras que las personas residentes que no pertenecen a estos regímenes suelen incorporarse al Seguro Nacional de Salud. Existe además un sistema específico para personas de 75 años o más. Las personas adultas no mayores pagan alrededor del 30% del costo de las prestaciones médicas cubiertas, mientras que para personas mayores existen porcentajes distintos según edad e ingresos. \nLa atención psiquiátrica médicamente cubierta puede recibirse a través de estos seguros, generalmente con copagos, por lo que no toda la atención es gratuita.Para determinados tratamientos psiquiátricos ambulatorios existe un programa de apoyo financiero que puede reducir el copago al 10%, sujeto a condiciones y límites de gasto. Existen mecanismos de reducción de gastos para personas elegibles que requieren tratamiento psiquiátrico ambulatorio. Persisten barreras relacionadas con los costos, la distribución de especialistas y el estigma hacia los trastornos mentales.",
+    "indicators": "Se monitorean indicadores como el número de suicidios, las tasas de mortalidad por suicidio y su distribución por edad, sexo y territorio. También se estudian factores relacionados con la salud mental laboral, el exceso de trabajo y las muertes asociadas al karoshi. El MHLW (Ministerio de Salud, Trabajo y Bienestar, en japonés Kōsei-rōdō-shō,) publica estadísticas de suicidio basadas en registros de la Agencia Nacional de Policía, además de informes anuales y datos preliminares. Entre las referencias proporcionadas constan el Libro Blanco de Prevención del Suicidio 2025 y estadísticas provisionales hasta octubre de 2026.",
+    "plan": "Las políticas japonesas se sustentan en la Ley Básica de Medidas contra el Suicidio de 2006, la legislación sobre salud mental y bienestar de las personas con trastornos mentales y las estrategias nacionales de prevención del suicidio. Entre sus instrumentos destaca el marco general de políticas integrales de prevención del suicidio revisado en 2022. Se impulsan el sistema comunitario de atención integral, la prevención de problemas de salud mental relacionados con el trabajo y el programa «Cocoro Supporters», que plantea como objetivo formar un millón de personas de apoyo comunitario para 2033.",
+    "updated": "MHLW — 2024/2025/2026"
+  }
 }
