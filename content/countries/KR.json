@@ -4,11 +4,11 @@
   "region": "asia",
   "summary": "La prevención del suicidio y la salud mental escolar tienen alta prioridad.",
   "values": {
-    "depression": 4,
+    "depression": 2.66,
     "anxiety": 5.2,
-    "eating": 0.37,
-    "bipolar": 0.62,
-    "schizophrenia": 0.29
+    "eating": 0.39,
+    "bipolar": 0.37,
+    "schizophrenia": 0.31
   },
   "policy": {
     "actions": "Se desarrollan programas de promoción de la salud mental, prevención del suicidio, detección temprana, tratamiento y rehabilitación. También se ofrecen servicios de apoyo psicológico para personas que experimentan dificultades emocionales, ansiedad o depresión. El Gobierno impulsa el Programa Nacional de Apoyo al Bienestar Mental, que proporciona sesiones de asesoramiento psicológico profesional. ",
