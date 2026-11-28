@@ -4,11 +4,11 @@
   "region": "asia",
   "summary": "La política combina atención primaria, servicios especializados y apoyo comunitario.",
   "values": {
-    "depression": 3.8,
-    "anxiety": 4.5,
-    "eating": 0.25,
-    "bipolar": 0.5,
-    "schizophrenia": 0.27
+    "depression": 2.96,
+    "anxiety": 3.19,
+    "eating": 0.24,
+    "bipolar": 0.48,
+    "schizophrenia": 0.3
   },
   "policy": {
     "actions": "Desarrolla acciones de promoción, prevención, diagnóstico, tratamiento y rehabilitación de trastornos mentales mediante sus servicios públicos de salud. Se abordan problemas como la depresión, la ansiedad, los trastornos mentales graves, las adicciones y la prevención del suicidio. También se desarrollan iniciativas de apoyo psicológico para niños, adolescentes y jóvenes, especialmente desde el ámbito educativo. Las referencias oficiales proporcionadas para 2026 mencionan reformas del sistema de salud mental, fortalecimiento de la atención psicológica juvenil y programas regionales de prevención de conductas suicidas.",
