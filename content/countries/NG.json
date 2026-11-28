@@ -1,8 +1,8 @@
 {
-  "iso": "NG",
   "name": "Nigeria",
-  "summary": "La política depende de ampliar personal, medicamentos esenciales y primer nivel.",
+  "iso": "NG",
   "region": "africa",
+  "summary": "La política depende de ampliar personal, medicamentos esenciales y primer nivel.",
   "values": {
     "depression": 3.9,
     "anxiety": 5,
@@ -10,6 +10,12 @@
     "bipolar": 0.45,
     "schizophrenia": 0.26
   },
-  "policy": {},
-  "observations": []
+  "policy": {
+    "actions": "Se realizan acciones de promoción, prevención, detección y tratamiento de trastornos mentales. Se busca ampliar la atención de problemas como depresión y ansiedad, prevenir el suicidio y ofrecer apoyo psicológico en comunidades y situaciones de emergencia.",
+    "how": "El sistema combina servicios públicos y privados. Se busca integrar la atención de salud mental en los centros de atención primaria, para facilitar la detección temprana, el tratamiento inicial y la derivación a especialistas. También se promueve la atención comunitaria.",
+    "coverage": "La atención se ofrece mediante servicios públicos y privados, pero el acceso sigue siendo limitado. Gran parte de la población debe pagar directamente por los servicios y la cobertura de seguros para problemas de salud mental es muy baja.",
+    "indicators": "Se busca mejorar el registro de personas atendidas, los servicios disponibles y el acceso a tratamientos. Sin embargo, el país todavía trabaja en incorporar indicadores de salud mental a su sistema nacional de información sanitaria.",
+    "plan": "El principal marco normativo es la National Mental Health Act (2021), aprobada y publicada oficialmente en diciembre de 2022. No establece una fecha de caducidad. Busca proteger los derechos de las personas con problemas de salud mental, regular los servicios, promover la atención comunitaria y garantizar el acceso a tratamientos y rehabilitación.",
+    "updated": "Gobierno de Nigeria: National Mental Health Act - 2021"
+  }
 }
