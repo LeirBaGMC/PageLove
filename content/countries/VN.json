@@ -4,11 +4,11 @@
   "region": "asia",
   "summary": "La red distrital y el primer nivel sostienen la expansión de servicios.",
   "values": {
-    "depression": 3.7,
-    "anxiety": 4.4,
-    "eating": 0.25,
-    "bipolar": 0.49,
-    "schizophrenia": 0.27
+    "depression": 2.49,
+    "anxiety": 2.18,
+    "eating": 0.15,
+    "bipolar": 0.31,
+    "schizophrenia": 0.32
   },
   "policy": {
     "actions": "Se realizan acciones de prevención, detección y tratamiento de trastornos mentales, con programas dirigidos especialmente a personas con esquizofrenia y epilepsia. También se promueve la integración de la salud mental en la atención primaria y en los servicios escolares. ",
