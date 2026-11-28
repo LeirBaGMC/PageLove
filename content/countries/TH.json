@@ -1,15 +1,21 @@
 {
-  "iso": "TH",
   "name": "Tailandia",
-  "summary": "La atención primaria y los equipos distritales amplían el acceso.",
+  "iso": "TH",
   "region": "asia",
+  "summary": "La atención primaria y los equipos distritales amplían el acceso.",
   "values": {
-    "depression": 3.8,
-    "anxiety": 4.6,
-    "eating": 0.29,
-    "bipolar": 0.54,
-    "schizophrenia": 0.28
+    "depression": 2.25,
+    "anxiety": 2.38,
+    "eating": 0.18,
+    "bipolar": 0.29,
+    "schizophrenia": 0.3
   },
-  "policy": {},
-  "observations": []
+  "policy": {
+    "actions": "Se desarrollan programas de promoción de la salud mental, prevención, detección temprana y tratamiento de trastornos mentales. También existen iniciativas de prevención del suicidio, atención psicológica digital y apoyo a niños y adolescentes.",
+    "how": "La atención se brinda mediante hospitales psiquiátricos, hospitales generales, centros de salud y servicios comunitarios. Se busca integrar la salud mental en la atención primaria y fortalecer el acompañamiento de personas con experiencia en trastornos mentales. Desde 2024 se reconoce formalmente el apoyo entre pares como parte de los servicios de recuperación.",
+    "coverage": "La atención de trastornos como la depresión, la ansiedad y la psicosis está incluida en los principales esquemas públicos de cobertura sanitaria. Sin embargo, persisten dificultades por la escasez de profesionales y su concentración en las ciudades; aproximadamente el 40 % de los psiquiatras infantiles y adolescentes se encuentra en Bangkok, su capital.",
+    "indicators": "Se registran consultas, diagnósticos y utilización de servicios. En 2024 se contabilizaron aproximadamente 4,4 millones de consultas psiquiátricas ambulatorias. Además, una encuesta de 2023 indicó que solo el 10,6 % de la población había accedido a algún servicio de salud mental, lo que evidencia una importante brecha de atención.",
+    "plan": "Cuenta con un plan nacional de salud mental registrado por la OMS en 2024 y una ley específica de salud mental de 2019. También dispone de un Plan de Acción para desarrollar servicios integrados de salud mental para niños y adolescentes 2023–2027. Para el año fiscal 2027, el Departamento de Salud Mental estableció nuevas prioridades centradas en la prevención, la atención durante todas las etapas de vida y la mejora de los servicios.",
+    "updated": "Organización Mundial de la Salud – 2024, 2025, 2026 Thai Health Report – 2025 Departamento de Salud Mental de Tailandia – 2026 UNICEF Tailandia – 2024 "
+  }
 }
