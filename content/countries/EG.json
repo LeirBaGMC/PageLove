@@ -4,11 +4,11 @@
   "region": "africa",
   "summary": "La atención especializada se combina con esfuerzos de integración comunitaria.",
   "values": {
-    "depression": 4.1,
-    "anxiety": 5.3,
-    "eating": 0.26,
-    "bipolar": 0.52,
-    "schizophrenia": 0.28
+    "depression": 4.89,
+    "anxiety": 6.11,
+    "eating": 0.25,
+    "bipolar": 0.62,
+    "schizophrenia": 0.32
   },
   "policy": {
     "actions": "Se desarrollan programas de prevención, detección temprana, atención psicológica y tratamiento de trastornos mentales y adicciones. También se han impulsado servicios de telepsicología y campañas para reducir el estigma.",
