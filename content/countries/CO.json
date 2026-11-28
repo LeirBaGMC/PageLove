@@ -4,11 +4,11 @@
   "region": "latam",
   "summary": "El mapa sitúa la salud mental en un sistema con énfasis creciente en atención primaria y territorio.",
   "values": {
-    "depression": 4.9,
-    "anxiety": 6.5,
-    "eating": 0.38,
-    "bipolar": 0.72,
-    "schizophrenia": 0.32
+    "depression": 2.47,
+    "anxiety": 6.22,
+    "eating": 0.32,
+    "bipolar": 0.65,
+    "schizophrenia": 0.33
   },
   "policy": {
     "actions": "Se desarrollan acciones de promoción de la salud mental, prevención de trastornos, detección temprana, atención integral, rehabilitación e inclusión social. También se trabaja en la prevención del consumo problemático de sustancias y la reducción del estigma y la discriminación.",
