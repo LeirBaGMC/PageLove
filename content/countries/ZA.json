@@ -1,8 +1,8 @@
 {
-  "iso": "ZA",
   "name": "Sudáfrica",
-  "summary": "La integración comunitaria y primaria convive con brechas de recursos.",
+  "iso": "ZA",
   "region": "africa",
+  "summary": "La integración comunitaria y primaria convive con brechas de recursos.",
   "values": {
     "depression": 4.2,
     "anxiety": 5.7,
@@ -10,6 +10,12 @@
     "bipolar": 0.65,
     "schizophrenia": 0.3
   },
-  "policy": {},
-  "observations": []
+  "policy": {
+    "actions": "Se desarrollan acciones de promoción, prevención, detección, tratamiento y rehabilitación de trastornos mentales mediante su sistema de salud pública. Destacan la atención de la depresión, ansiedad, trastornos mentales graves, consumo problemático de sustancias y prevención del suicidio. El Marco de Política Nacional de Salud Mental y Plan Estratégico 2023–2030 promueve la integración de la salud mental en los servicios sanitarios generales, el fortalecimiento de la atención comunitaria, la protección de los derechos humanos y la reducción del estigma. Las guías sanitarias de 2026 también incorporan actividades de detección de problemas de salud mental en la atención de personas con VIH y tuberculosis.",
+    "how": "La atención se organiza mediante un sistema descentralizado, coordinado por el Departamento Nacional de Salud y los departamentos provinciales. Participan clínicas de atención primaria, centros comunitarios de salud, hospitales generales, establecimientos psiquiátricos y equipos multidisciplinarios. Se busca integrar la evaluación y el tratamiento de problemas de salud mental en los servicios generales de salud, facilitando la identificación temprana, la derivación a especialistas y el seguimiento comunitario. El Plan Estratégico 2023–2030 también contempla la coordinación entre los sectores sanitario, educativo y social, así como la rehabilitación psicosocial y el fortalecimiento de los servicios territoriales.",
+    "coverage": "Dispone de un sistema sanitario mixto y desigual, integrado por una red pública financiada mediante impuestos y un sector privado que funciona principalmente a través de seguros médicos (medical schemes) y pagos particulares. La población puede acudir a los servicios públicos de salud sin que sea obligatorio tener un seguro médico privado o un empleo formal. La atención primaria pública generalmente es gratuita para las personas elegibles, mientras que determinadas prestaciones hospitalarias pueden estar sujetas a tarifas calculadas según los ingresos y la categoría del paciente. El acceso al sector privado depende principalmente de la capacidad de pago o del aseguramiento contratado. Aunque el país busca ampliar la cobertura mediante reformas de financiamiento sanitario, persisten desigualdades económicas, territoriales y de disponibilidad de especialistas, especialmente entre las provincias y las zonas rurales y urbanas.\n",
+    "indicators": "Se consideran indicadores como las tasas de mortalidad por suicidio, los intentos de suicidio, la detección de problemas de salud mental en atención primaria, la disponibilidad de profesionales y la capacidad de los establecimientos sanitarios. El Departamento Nacional de Salud incorpora indicadores y metas de seguimiento en sus planes estratégicos y anuales de desempeño, mientras que Statistics South Africa recopila información sobre mortalidad y causas de muerte. ",
+    "plan": "La Ley de Atención en Salud Mental de 2002 (Mental Health Care Act 17 of 2002) establece disposiciones para la atención, tratamiento, rehabilitación y protección de los derechos de las personas con trastornos mentales. El Marco de Política Nacional de Salud Mental y Plan Estratégico 2023–2030 orienta la transformación del sistema hacia una atención comunitaria, integrada y basada en derechos humanos. También se incluyen el Plan Estratégico del Departamento Nacional de Salud 2025–2030 y el Plan Anual de Desempeño 2026–2027",
+    "updated": "Departamento Nacional de Salud de Sudáfrica (National Department of Health) -2023/2025 Statistics South Africa (Stats SA)-2022"
+  }
 }
