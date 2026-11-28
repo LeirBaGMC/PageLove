@@ -4,11 +4,11 @@
   "region": "europe",
   "summary": "La integración en el SNS permite seguir continuidad y acceso temprano.",
   "values": {
-    "depression": 4.3,
-    "anxiety": 5.9,
-    "eating": 0.43,
-    "bipolar": 0.76,
-    "schizophrenia": 0.3
+    "depression": 4.21,
+    "anxiety": 13.71,
+    "eating": 0.44,
+    "bipolar": 0.74,
+    "schizophrenia": 0.27
   },
   "policy": {
     "actions": "Desarrolla programas de promoción del bienestar psicológico, prevención de trastornos mentales, detección temprana, tratamiento y rehabilitación psicosocial mediante el Servicio Nacional de Salud (SNS). Destacan el Programa Nacional para la Salud Mental, la prevención del suicidio, la atención de la depresión, ansiedad y trastornos mentales graves, así como las intervenciones dirigidas a grupos vulnerables. También promueve la integración comunitaria, la reducción del estigma y el fortalecimiento de los servicios territoriales.",
