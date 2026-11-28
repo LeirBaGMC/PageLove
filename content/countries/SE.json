@@ -1,15 +1,21 @@
 {
-  "iso": "SE",
   "name": "Suecia",
-  "summary": "La respuesta se apoya en atención pública, infancia y prevención.",
+  "iso": "SE",
   "region": "europe",
+  "summary": "La respuesta se apoya en atención pública, infancia y prevención.",
   "values": {
-    "depression": 4.2,
-    "anxiety": 6.1,
-    "eating": 0.48,
-    "bipolar": 0.82,
-    "schizophrenia": 0.31
+    "depression": 4.63,
+    "anxiety": 7.54,
+    "eating": 0.54,
+    "bipolar": 0.62,
+    "schizophrenia": 0.23
   },
-  "policy": {},
-  "observations": []
+  "policy": {
+    "actions": "Se trabaja en la promoción del bienestar psicológico, la prevención de trastornos mentales, la detección temprana, la atención y la rehabilitación. También se prioriza la prevención del suicidio, la salud mental infantil y juvenil y la reducción de las desigualdades en el acceso a la atención. ",
+    "how": "Suecia tiene un sistema sanitario descentralizado. Las regiones gestionan la atención primaria, especializada y psiquiátrica, mientras que los municipios atienden necesidades relacionadas con personas mayores, discapacidad, apoyo social y problemas de consumo de sustancias. La atención comienza generalmente en los centros de salud y, cuando se requiere, continúa en servicios psiquiátricos especializados. Se promueve un enfoque comunitario e interdisciplinario.",
+    "coverage": "Suecia cuenta con cobertura sanitaria universal financiada principalmente mediante impuestos. La atención de salud mental está integrada en el sistema público y se ofrece a través de servicios regionales y municipales. También existen prestadores privados, algunos financiados mediante acuerdos con las regiones. ",
+    "indicators": "Se utilizan indicadores de bienestar psicológico, ansiedad, estrés, malestar mental grave, diagnósticos, consultas y suicidios. Según el informe nacional de salud pública de 2025, el 11 % de la población de 16 a 84 años presentó síntomas indicativos de malestar psicológico grave durante 2024. Además, el 44 % de la población de 16 a 84 años manifestó preocupación o ansiedad en 2024. ",
+    "plan": "La estrategia nacional “Det handlar om livet” o “Se trata de la vida” en español, desde 2025 hasta el 2034.  Aborda conjuntamente la salud mental y la prevención del suicidio. Establece 4 objetivos generales: mejorar la salud mental de la población, reducir las muertes por suicidio, disminuir las desigualdades en salud mental y reducir las consecuencias negativas de los trastornos psiquiátricos. Cuenta con un plan de acción conjunto para 2026-2028.",
+    "updated": "Agencia de Salud Pública de Suecia - 2025 Junta Nacional de Salud y Bienestar de Suecia - 2025 OMS - 2024 Organización para la Cooperación y el Desarrollo Económicos - 2025"
+  }
 }
