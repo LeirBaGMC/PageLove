@@ -406,12 +406,12 @@ function CountryPanel({
               <strong>{higher}</strong>
               <span>indicador más alto</span>
             </div>
-            <div>
-              {Number.isFinite(country.score) && (
+            {Number.isFinite(country.score) && (
+              <div>
                 <strong>{country.score + "/5"}</strong>
-              )}
-              <span>respuesta pública</span>
-            </div>
+                <span>respuesta pública</span>
+              </div>
+            )}
           </div>
           <p className="caveat">
             Estimación orientativa para explorar órdenes de magnitud.
