@@ -407,11 +407,9 @@ function CountryPanel({
               <span>indicador más alto</span>
             </div>
             <div>
-              <strong>
-                {Number.isFinite(country.score)
-                  ? country.score + "/5"
-                  : "Pendiente"}
-              </strong>
+              {Number.isFinite(country.score) && (
+                <strong>{country.score + "/5"}</strong>
+              )}
               <span>respuesta pública</span>
             </div>
           </div>
@@ -650,7 +648,7 @@ function CompareView({
         {[a, b].map((c, i) => (
           <article key={i} className="panel method-card">
             <h3>{c?.name}</h3>
-            <p>{c?.policy.actions || "Pendiente de documentación nacional."}</p>
+            {c?.policy.actions && <p>{c.policy.actions}</p>}
             <p>{c?.policy.coverage}</p>
             <Source url={c?.policy.link} />
           </article>
@@ -702,35 +700,29 @@ function PolicyView({ content, country, countries, onCountryChange, onEdit }) {
             <div>
               <p className="eyebrow">{country.regionLabel} · marco público</p>
               <h3>{country.name}</h3>
-              <p>{country.policy.source || "Documentación pendiente"}</p>
+              {country.policy.source && <p>{country.policy.source}</p>}
             </div>
-            <div className="score-block">
-              <strong>
-                {Number.isFinite(country.score)
-                  ? country.score + "/5"
-                  : "Pendiente"}
-              </strong>
-              <span>respuesta pública</span>
-            </div>
+            {Number.isFinite(country.score) && (
+              <div className="score-block">
+                <strong>{country.score + "/5"}</strong>
+                <span>respuesta pública</span>
+              </div>
+            )}
           </div>
           <div className="policy-grid">
-            {fields.map(([field, title]) => (
+            {fields.filter(([field]) => country.policy[field]).map(([field, title]) => (
               <div key={field}>
                 <h4>{title}</h4>
-                <p>
-                  {country.policy[field] ||
-                    "Pendiente de documentación nacional."}
-                </p>
+                <p>{country.policy[field]}</p>
               </div>
             ))}
-            <div>
-              <h4>Actualización y fuente</h4>
-              <p>
-                {country.policy.source || "Fuente pendiente"} ·{" "}
-                {country.policy.updated || "Fecha pendiente"}
-              </p>
-              <Source url={country.policy.link} />
-            </div>
+            {(country.policy.source || country.policy.updated || country.policy.link) && (
+              <div>
+                <h4>Actualización y fuente</h4>
+                <p>{[country.policy.source, country.policy.updated].filter(Boolean).join(" · ")}</p>
+                <Source url={country.policy.link} />
+              </div>
+            )}
           </div>
           {onEdit && (
             <button className="text-button" onClick={onEdit}>
@@ -780,7 +772,7 @@ function MethodView({ content }) {
         {Object.entries(methodLabels).map(([key, title]) => (
           <article className="panel method-card" key={key}>
             <h3>{title}</h3>
-            <p>{content[key] || "Pendiente de información."}</p>
+            {content[key] && <p>{content[key]}</p>}
           </article>
         ))}
         <article className="panel method-card">
@@ -982,16 +974,14 @@ function App() {
               ["politicas", "02", "Políticas públicas"],
               ["comparar", "03", "Comparar países"],
               ["metodologia", "04", "Metodología"],
-              ["admin", "05", "Administración"],
             ]
-              .filter(([tab]) => tab !== "admin" || content.showAdmin)
               .map(([tab, number, label]) => (
                 <button
                   type="button"
                   key={tab}
                   className={`nav-item ${activeTab === tab ? "active" : ""}`}
                   aria-current={activeTab === tab ? "page" : undefined}
-                  onClick={() => tab === "admin" ? window.location.assign(cmsUrl) : changeTab(tab)}
+                  onClick={() => changeTab(tab)}
                 >
                   <span>{number}</span>
                   {label}
@@ -1259,7 +1249,7 @@ function App() {
               country={policyCountry}
               countries={countries}
               onCountryChange={(id) => setPolicyCountryId(id)}
-              onEdit={content.showAdmin ? () => window.location.assign(cmsUrl) : null}
+              onEdit={null}
             />
           )}
           {activeTab === "metodologia" && <MethodView content={content} />}

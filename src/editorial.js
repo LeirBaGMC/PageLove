@@ -12,7 +12,7 @@ export const editorial = {
   limits:
     "Un porcentaje poblacional no permite diagnosticar a una persona ni estimar su riesgo. Las diferencias entre países pueden reflejar encuestas, definiciones, años o coberturas distintas.",
   construction:
-    "Las fichas organizan la información por país, trastorno, año, población y fuente. La versión inicial calcula las series por año y grupo mediante factores aplicados a valores de referencia. Esas series son ilustrativas. Las políticas sin documentación nacional quedan pendientes.",
+    "Las fichas organizan la información por país, trastorno, año, población y fuente. La versión inicial calcula las series por año y grupo mediante factores aplicados a valores de referencia. Esas series son ilustrativas.",
   community:
     "La OMS recomienda desarrollar servicios cercanos al lugar donde viven las personas, coordinar la atención sanitaria y social y proteger sus derechos durante la transición desde instituciones de larga estancia.",
   communityUrl: "https://www.who.int/publications/i/item/9789240124134",
